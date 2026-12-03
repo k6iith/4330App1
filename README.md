@@ -9,4 +9,4 @@ A simple web app to keep track of homework assignments for the week. You can add
 - Persistent local storage saving data directly in your browser
 
 ## How to Use
-Simply open `index.html` in your browser.
+Simply open `index.html` in your browser
